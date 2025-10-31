@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Elite CPS Tester</title>
+
+  <!-- Local stylesheet -->
+  <link rel="stylesheet" href="./style.css" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1><span class="elite">ELITE</span> CPS</h1>
+      <p class="subtitle">Click as fast as you can in <strong>5 seconds</strong>!</p>
+    </header>
+
+    <main class="card">
+      <button id="clickBtn" class="click-button">START</button>
+
+      <div class="timer-circle">
+        <svg class="progress-ring" width="160" height="160">
+          <defs>
+            <linearGradient id="gradient">
+              <stop offset="0%" stop-color="#00c6ff"/>
+              <stop offset="100%" stop-color="#0072ff"/>
+            </linearGradient>
+          </defs>
+          <circle class="progress-ring__bg" cx="80" cy="80" r="72" />
+          <circle class="progress-ring__fill" cx="80" cy="80" r="72" />
+        </svg>
+        <div class="timer-text"><span id="timeLeft">5</span></div>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="label">Current</span>
+          <span id="currentCPS" class="value">0.00</span>
+        </div>
+        <div class="stat">
+          <span class="label">Best</span>
+          <span id="bestCPS" class="value">0.00</span>
+        </div>
+      </div>
+
+      <button id="resetBtn" class="reset-btn">Reset Test</button>
+    </main>
+
+    <section class="leaderboard">
+      <h2>Top 5 Legends</h2>
+      <ol id="rankingList">
+        <li class="placeholder">No records yet</li>
+      </ol>
+    </section>
+
+    <footer>© 2025 Elite CPS – Made with 🔥</footer>
+  </div>
+
+  <!-- Script -->
+  <script src="./script.js"></script>
+</body>
+</html>
